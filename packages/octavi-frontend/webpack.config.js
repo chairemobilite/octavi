@@ -94,12 +94,12 @@ module.exports = (env) => {
         },
         watchOptions: {
             // In dev, watch chaire-lib-frontend so CSS/TS changes trigger rebuild
-            // Exclude lib/styles from chaire-lib-frontend and transition-frontend since we use alias to point to src/styles
+            // Exclude lib/styles from chaire-lib-frontend and octavi-frontend since we use alias to point to src/styles
             ignored: isProduction
                 ? // In production, ignore all node_modules to avoid rebuilding the whole project
                 new RegExp('node_modules/')
                 : /* Ignore all node_modules except chaire-lib-frontend,
-                and also specifically ignore the lib/styles directory of chaire-lib-frontend and transition-frontend
+                and also specifically ignore the lib/styles directory of chaire-lib-frontend and octavi-frontend
                 (which we override via an alias to src/styles).
                 Paths are normalized and escaped: .replace(/\\/g,'/') for forward slashes and
                 .replace(/[.*+?^${}()|[\]\\]/g,'\\$&') escapes regex metacharacters (. * + ? ^ $ { } ( ) | [ ] \)
@@ -205,7 +205,7 @@ module.exports = (env) => {
             mainFields: ['browser', 'main', 'module'],
             modules: ['node_modules'],
             extensions: ['.json', '.js', '.ts', '.tsx'],
-            // In dev, read SCSS from chaire-lib-frontend and transition-frontend source so changes apply without running copy-files.
+            // In dev, read SCSS from chaire-lib-frontend and octavi-frontend source so changes apply without running copy-files.
             // maplibre-gl only publishes an "import" condition. tsc emits require(), which does not
             // match it.
             // Accepting "import" for every require() loads ESM helpers and breaks

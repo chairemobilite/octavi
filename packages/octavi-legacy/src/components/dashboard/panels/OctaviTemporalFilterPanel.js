@@ -8,7 +8,6 @@ import { LoadingPage } from 'chaire-lib-frontend/lib/components/pages';
 import { _isBlank }          from 'chaire-lib-common/lib/utils/LodashExtensions';
 import { getFilterIdx }      from '../../../services/ui/utils'
 
-// import Button from 'transition-frontend/src/components/input/Button'
 import InputMultiselect from 'chaire-lib-frontend/lib/components/input/InputMultiselect';
 import InputString from 'chaire-lib-frontend/lib/components/input/InputString';
 import octaviParameters      from '../../../services/ui/OctaviParameters';

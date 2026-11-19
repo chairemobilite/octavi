@@ -12,7 +12,7 @@ import {
     type PanelSectionProps
 } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
 //import BottomPanel from './OctaviBottomPanel';
-import MenuBar from 'transition-frontend/lib/components/dashboard/TransitionMenuBar';
+import MenuBar from './OctaviMenuBar';
 //import Toolbar from './OctaviToolbar';
 //import FullSizePanel from './OctaviFullSizePanel';
 import FullSizePanel from './OctaviFullSizePanel';
