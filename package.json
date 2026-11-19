@@ -9,8 +9,6 @@
         "transition/packages/chaire-lib-common",
         "transition/packages/chaire-lib-backend",
         "transition/packages/chaire-lib-frontend",
-        "transition/packages/transition-common",
-        "transition/packages/transition-frontend",
         "packages/octavi-legacy",
         "packages/octavi-common",
         "packages/octavi-backend",
