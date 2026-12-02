@@ -10,7 +10,7 @@
     "scripts": {
         "clean": "rimraf lib/",
         "cleanModules": "rimraf node_modules/",
-        "copy-files": "copyfiles -u 1 src/config/*.json lib/ && copyfiles -u 1 'src/**/*.d.ts' lib/",
+        "copy-files": "mkdir -p lib/config && cp -R src/config/*.json lib/config && (cd src && find . -type f -name '*.d.ts' -exec cp --parents {} ../lib/ \\;)",
         "compile": "yarn copy-files && yarn babel src --out-dir=lib",
         "compile:dev": "yarn babel src --out-dir=lib --watch",
         "test": "echo 'cross-env NODE_ENV=test jest --config=jest.config.js'",
@@ -50,7 +50,7 @@
         "react-switch": "^7.1.0",
         "stream-chain": "^3.4.0",
         "stream-json": "^1.9.1",
-        "uuid": "^11.1.0"
+        "uuid": "^14.0.3"
     },
     "devDependencies": {
         "@babel/cli": "^7.10.5",
@@ -73,11 +73,10 @@
         "@babel/runtime": "^7.10.5",
         "babel-jest": "^26.1.0",
         "babel-plugin-emotion": "10.0.33",
-        "copyfiles": "^2.4.1",
         "cross-env": "^10.1.0",
         "dotenv": "^17.2.3",
         "jest": "^30.5.2",
         "json-loader": "^0.5.7",
-        "rimraf": "^6.1.3"
+        "rimraf": "^6.1.4"
     }
 }

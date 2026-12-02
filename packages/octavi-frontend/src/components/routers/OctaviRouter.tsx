@@ -18,8 +18,8 @@ import ResetPasswordPage from 'chaire-lib-frontend/lib/components/pages/ResetPas
 import UnconfirmedPage from 'chaire-lib-frontend/lib/components/pages/UnconfirmedPage';
 import PrivateRoute from 'chaire-lib-frontend/lib/components/routers/PrivateRoute';
 import PublicRoute from 'chaire-lib-frontend/lib/components/routers/PublicRoute';
-import { DashboardContribution } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
-import { MainMapProps } from '../map/OctaviMainMap';
+import type { DashboardContribution } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
+import type { MainMapProps } from '../map/OctaviMainMap';
 
 type TransitionRouterProps = {
     contributions: DashboardContribution[];
