@@ -129,10 +129,6 @@ module.exports = (env) => {
                     type: 'asset'
                 },
                 {
-                    test: /\.glsl$/,
-                    use: 'ts-shader-loader'
-                },
-                {
                     test: /\.s?css$/,
                     use: [
                         styleLoader, // In dev, style-loader injects CSS via <style> so SCSS changes apply after reload without a separate .css file
