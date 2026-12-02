@@ -5,7 +5,7 @@
  * License text available at https://opensource.org/licenses/MIT
  */
 import React from 'react';
-import { withTranslation, WithTranslation } from 'react-i18next';
+import { withTranslation, type WithTranslation } from 'react-i18next';
 import type { Status as ResponseStatus } from 'chaire-lib-common/lib/utils/Status';
 
 import * as Status from 'chaire-lib-common/lib/utils/Status';
@@ -19,7 +19,11 @@ import {
     loadLocalStorageFromFilter,
     saveLocalStorageDataFromFilter
 } from 'octavi-legacy/lib/services/ui/localStorageManager';
-import GeospatialHeatmap, { HeatmapFeature, HeatmapFeatureCollection, HeatmapStop } from './GeospatialHeatmap';
+import GeospatialHeatmap, {
+    type HeatmapFeature,
+    type HeatmapFeatureCollection,
+    type HeatmapStop
+} from './GeospatialHeatmap';
 import { buildHeatmapStops } from './HeatmapStops';
 
 const DATA_TYPE = 'totalCountGraph';

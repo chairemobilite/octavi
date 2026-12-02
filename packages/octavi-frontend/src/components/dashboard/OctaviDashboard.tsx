@@ -4,13 +4,13 @@
  * This file is licensed under the MIT License.
  * License text available at https://opensource.org/licenses/MIT
  */
-import React, { PropsWithChildren } from 'react';
+import React, { type PropsWithChildren } from 'react';
 import _get from 'lodash/get';
-import io, { Socket } from 'socket.io-client';
-import { withTranslation, WithTranslation } from 'react-i18next';
+import io, { type Socket } from 'socket.io-client';
+import { withTranslation, type WithTranslation } from 'react-i18next';
 import EventEmitter from 'events';
 
-import { MainMapProps } from '../map/OctaviMainMap';
+import type { MainMapProps } from '../map/OctaviMainMap';
 import FullSizePanel from 'chaire-lib-frontend/lib/components/dashboard/FullSizePanel';
 import { LoadingPage } from 'chaire-lib-frontend/lib/components/pages';
 import Toolbar from 'chaire-lib-frontend/lib/components/dashboard/Toolbar';
@@ -26,15 +26,15 @@ import serviceLocator from 'chaire-lib-common/lib/utils/ServiceLocator';
 import NotificationService from 'chaire-lib-common/lib/services/events/Notifications';
 import Preferences from 'chaire-lib-common/lib/config/Preferences';
 import ConfirmModal from 'chaire-lib-frontend/lib/components/modal/ConfirmModal';
-import {
+import type {
     Contribution,
     DashboardContribution,
     PanelSectionProps
 } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
 import DataSourceCollection from 'chaire-lib-common/lib/services/dataSource/DataSourceCollection';
 import ZoneGeojsonCollection from 'octavi-common/lib/services/zones/ZoneGeojsonCollection';
-import { GenericAttributes } from 'chaire-lib-common/lib/utils/objects/GenericObject';
-import { ObjectWithHistory } from 'chaire-lib-common/lib/utils/objects/ObjectWithHistory';
+import type { GenericAttributes } from 'chaire-lib-common/lib/utils/objects/GenericObject';
+import type { ObjectWithHistory } from 'chaire-lib-common/lib/utils/objects/ObjectWithHistory';
 
 interface DashboardProps extends WithTranslation {
     contributions: DashboardContribution[];

@@ -4,7 +4,7 @@ import OctaviHighlights from 'octavi-legacy/lib/components/dashboard/panels/Octa
 import OctaviMapPanel from '../sections/octaviMaps/OctaviMapPanel';
 import { LoadingPage } from 'chaire-lib-frontend/lib/components/pages';
 import serviceLocator from 'chaire-lib-common/lib/utils/ServiceLocator';
-import { LayoutSectionProps } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
+import type { LayoutSectionProps } from 'chaire-lib-frontend/lib/services/dashboard/DashboardContribution';
 
 const FullSizePanel = (props: LayoutSectionProps) => {
     const [dataSourceCollection, setDataSourceCollection] = React.useState(

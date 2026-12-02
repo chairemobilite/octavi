@@ -7,7 +7,7 @@
 import 'chaire-lib-backend/lib/config/dotenv.config';
 
 import knex from 'chaire-lib-backend/lib/config/shared/db.config';
-import { Knex } from 'knex';
+import type { Knex } from 'knex';
 
 import { OctaviTaxiDataImporter } from 'octavi-legacy/lib/services/importers/OctaviTaxiDataImporter';
 import serviceLocator from 'chaire-lib-common/lib/utils/ServiceLocator';

@@ -23,7 +23,7 @@ import verifyAuthentication from 'chaire-lib-frontend/lib/services/auth/verifyAu
 
 import 'chaire-lib-frontend/lib/styles/styles-transition.scss';
 import './styles/styles-octavi.scss';
-import { TFunction } from 'i18next';
+import type { TFunction } from 'i18next';
 import { OctaviDashboardContribution } from './components/dashboard/OctaviDashboardContributions';
 
 // MapLibre 6 loads the tile worker with `new Worker(url, { type: 'module' })`.

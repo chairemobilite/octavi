@@ -1,4 +1,4 @@
-import { Knex } from 'knex';
+import type { Knex } from 'knex';
 
 const enumName = 'tr_taxi_status';
 const enumValues = ['none', 'free', 'occupied', 'unavailable', 'oncoming', 'answering', 'off', 'other', 'unknown'];
