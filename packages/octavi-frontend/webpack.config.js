@@ -10,7 +10,6 @@ const webpack = require('webpack');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
-const { CleanWebpackPlugin } = require('clean-webpack-plugin');
 const CompressionPlugin = require('compression-webpack-plugin');
 require('chaire-lib-backend/lib/config/dotenv.config');
 
@@ -86,7 +85,9 @@ module.exports = (env) => {
         output: {
             path: bundleOutputPath,
             filename: bundleFileName,
-            publicPath: '/dist/'
+            publicPath: '/dist/',
+            // Remove the files of previous production builds
+            clean: isProduction
         },
         watchOptions: {
             // In dev, watch chaire-lib-frontend so CSS/TS changes trigger rebuild
@@ -152,11 +153,6 @@ module.exports = (env) => {
             ]
         },
         plugins: [
-            new CleanWebpackPlugin({
-                dry: !isProduction,
-                verbose: true,
-                cleanAfterEveryBuildPatterns: ['**/*', '!images/**', '!*.html']
-            }),
             new HtmlWebpackPlugin({
                 filename: htmlFileName,
                 template: path.join(publicDirectory, 'index.html')

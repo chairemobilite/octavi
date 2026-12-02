@@ -51,7 +51,6 @@
     "@types/react-dom": "^19.2.3",
     "@types/react-mathjax": "^1.0.4",
     "chaire-lib-backend": "workspace:^",
-    "clean-webpack-plugin": "^4.0.0",
     "compression-webpack-plugin": "^12.0.0",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.1.2",
